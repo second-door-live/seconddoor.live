@@ -7,7 +7,7 @@ Cloudflare redirect rule.
 Visits are counted by Cloudflare Web Analytics (the beacon before `</body>`, with seconddoor.live's public site
 token): no cookies, so no consent banner, and the footer says so.
 
-The click-through demo with made-up data lives at https://second-door-live.github.io and is made from the
+The click-through demo with made-up data lives at https://demo.seconddoor.live and is made from the
 platform's own repository.
 
 To look at it locally:
